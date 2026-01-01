@@ -1,0 +1,110 @@
+[
+    {
+        "id": "TCK-1001",
+        "title": "Unable to login to account",
+        "description": "Customer reports that they are unable to login with their credentials.",
+        "customer": "John Doe",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-20T10:15:00Z"
+    },
+    {
+        "id": "TCK-1002",
+        "title": "Payment not going through",
+        "description": "Customer attempted to make a payment using a credit card, but the transaction failed multiple times.",
+        "customer": "Jane Smith",
+        "priority": "Urgent",
+        "status": "In Progress",
+        "createdAt": "2025-09-21T14:30:00Z"
+    },
+    {
+        "id": "TCK-1003",
+        "title": "Mobile app crashes on launch",
+        "description": "Customer reports that the iOS mobile app crashes immediately upon opening after the latest update.",
+        "customer": "Michael Johnson",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-22T09:45:00Z"
+    },
+    {
+        "id": "TCK-1004",
+        "title": "Feature request: Dark mode",
+        "description": "Customer has requested the addition of a dark mode feature for the web dashboard.",
+        "customer": "Emily Davis",
+        "priority": "Low",
+        "status": "Resolved",
+        "createdAt": "2025-09-23T12:00:00Z"
+    },
+    {
+        "id": "TCK-1005",
+        "title": "Delayed order delivery",
+        "description": "Customer reports that their order placed on 2025-09-18 has not yet been delivered.",
+        "customer": "David Wilson",
+        "priority": "Medium",
+        "status": "Pending",
+        "createdAt": "2025-09-24T16:10:00Z"
+    },
+    {
+        "id": "TCK-1006",
+        "title": "Error when uploading files",
+        "description": "Customer cannot upload PDF files larger than 5MB. System returns a server error.",
+        "customer": "Sophia Martinez",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-25T11:20:00Z"
+    },
+    {
+        "id": "TCK-1007",
+        "title": "Account suspended unexpectedly",
+        "description": "Customer account was suspended without notice. Needs urgent review to restore access.",
+        "customer": "Liam Brown",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2025-09-25T13:50:00Z"
+    },
+    {
+        "id": "TCK-1008",
+        "title": "Notification emails not received",
+        "description": "Customer is not receiving email alerts for order updates.",
+        "customer": "Olivia Taylor",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-26T08:40:00Z"
+    },
+    {
+        "id": "TCK-1009",
+        "title": "Refund request for double charge",
+        "description": "Customer was charged twice for the same order and requests a refund.",
+        "customer": "James Anderson",
+        "priority": "Urgent",
+        "status": "Pending",
+        "createdAt": "2025-09-26T09:15:00Z"
+    },
+    {
+        "id": "TCK-1010",
+        "title": "Website loads very slowly",
+        "description": "Customer reports that the website performance is extremely slow, especially on product pages.",
+        "customer": "Isabella Thomas",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "2025-09-26T10:25:00Z"
+    },
+    {
+        "id": "TCK-1011",
+        "title": "Chat support not available",
+        "description": "Customer tried contacting support via chat but the option is missing on their dashboard.",
+        "customer": "Ethan White",
+        "priority": "Low",
+        "status": "Resolved",
+        "createdAt": "2025-09-27T07:05:00Z"
+    },
+    {
+        "id": "TCK-1012",
+        "title": "Issue with two-factor authentication",
+        "description": "Customer cannot log in because the two-factor authentication code is not being sent to their phone.",
+        "customer": "Ava Harris",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-27T09:30:00Z"
+    }
+]
